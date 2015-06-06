@@ -1,1 +1,1 @@
-[game](wangwanggame.com)
+[game](read.md)
