@@ -1,1 +1,1 @@
-[game](read.md)
+[game](./read.md)
